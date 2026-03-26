@@ -1,0 +1,42 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 26 Mar 2026 20:11:17 at https://www.zhcxkj.com/ +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC2%Pxs2u1%s%uN0%I0p3DaK0c8T30R3H0%kf2o0%f#f -F "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.0)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.zhcxkj.com/ -O1 "C:\My Copy Websites\网站COPYnew" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+20:11:27	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/index.php/Home/index/contact2.html (from https://www.zhcxkj.com/)
+20:11:29	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/index.php/Home/index/news.html (from https://www.zhcxkj.com/)
+20:17:08	Warning: 	Retry after error -4 (Incorrect length (4237949 Bytes, 4259366 expected)) at link https://www.zhcxkj.com/Public/home/images/statement.jpg (from https://www.zhcxkj.com/)
+20:17:16	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.eot (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:16	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.eot? (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:16	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.woff2 (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:16	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.woff (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:16	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.ttf (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:18	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/home/fonts/glyphicons-halflings-regular.svg (from https://www.zhcxkj.com/Public/home/css/bootstrap.min.css)
+20:17:23	Warning: 	Retry after error -4 (Incorrect length (257207 Bytes, 261914 expected)) at link https://www.zhcxkj.com/Public/uploads/2024-08-19/bc083564a0909188319146250fc20892.jpg (from https://www.zhcxkj.com/news/14)
+20:17:24	Warning: 	Retry after error -4 (Incorrect length (1049965 Bytes, 1113765 expected)) at link https://www.zhcxkj.com/Public/uploads/2024-09-12/IMG_0209.JPG (from https://www.zhcxkj.com/news/17)
+20:17:27	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/index.php/Home/index/contact.html (from https://www.zhcxkj.com/contact)
+20:17:27	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/talent/post/2 (from https://www.zhcxkj.com/talent)
+20:17:32	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/talent/post/3 (from https://www.zhcxkj.com/talent)
+20:17:35	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/talent/post/4 (from https://www.zhcxkj.com/talent)
+20:17:41	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/talent/post/5 (from https://www.zhcxkj.com/talent)
+20:18:09	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/talent/post/8 (from https://www.zhcxkj.com/talent)
+20:18:13	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/index.php/Home/index/more.html (from https://www.zhcxkj.com/talent)
+20:18:30	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/join/talent/7 (from https://www.zhcxkj.com/talent)
+20:18:35	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/join/talent/32 (from https://www.zhcxkj.com/talent)
+20:18:37	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/join/talent/33 (from https://www.zhcxkj.com/talent)
+20:18:44	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/join/talent/25 (from https://www.zhcxkj.com/talent)
+20:18:47	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/join/talent/28 (from https://www.zhcxkj.com/talent)
+20:18:49	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/Public/ (from https://www.zhcxkj.com/life)
+20:18:53	Warning: 	Retry after error 500 (Internal Server Error) at link libs.baidu.com/jquery/1.9.1/jquery.min.js (from https://www.zhcxkj.com/life)
+20:19:03	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/news/detail/137 (from https://www.zhcxkj.com/news/detail/140)
+20:19:03	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/news/detail/160 (from https://www.zhcxkj.com/news/detail/159)
+20:19:03	Error: 	"Not Found" (404) at link https://www.zhcxkj.com/news/detail/117 (from https://www.zhcxkj.com/news/detail/135)
+20:19:03	Warning: 	Retry after error 500 (Internal Server Error) at link libs.baidu.com/jquery/1.9.1/jquery.min.js (from https://www.zhcxkj.com/life)
+20:19:04	Warning: 	Retry after error 500 (Internal Server Error) at link libs.baidu.com/jquery/1.9.1/jquery.min.js (from https://www.zhcxkj.com/life)
+20:19:05	Error: 	"Internal Server Error" (500) after 3 retries at link libs.baidu.com/jquery/1.9.1/jquery.min.js (from https://www.zhcxkj.com/life)
+
+HTTrack Website Copier/3.49-2 mirror complete in 7 minutes 48 seconds : 242 links scanned, 210 files written (70954796 bytes overall), 208 files updated [76409479 bytes received at 163268 bytes/sec], 2.8 requests per connection
+(25 errors, 6 warnings, 0 messages)

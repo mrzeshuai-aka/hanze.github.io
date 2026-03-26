@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.zhcxkj.com	TRUE	/	FALSE	1999999999	PHPSESSID	496p9o4a4k3q1u0nq1ffpu29b0
+
